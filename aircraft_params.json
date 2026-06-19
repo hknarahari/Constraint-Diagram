@@ -1,0 +1,13 @@
+{
+    "mass_kg": 10000.0,
+    "aspect_ratio": 2.0,
+    "efficiency": 0.8,
+    "cd0_sub": 0.016,
+    "k_sub": 0.16,
+    "cd0_sup": 0.035,
+    "k_sup": 0.4,
+    "cl_max_to": 2.2,
+    "s_g_m": 900.0,
+    "beta_acc": 0.8,
+    "maximum_thrust_N": 150000.0
+}
